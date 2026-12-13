@@ -14,7 +14,7 @@
   let directTarget = "web"; // "web" (muse) or "pickle"
   let roomMode = sessionStorage.getItem(MODE_KEY) || "single"; // "single" or "meeting"
   let meetingTurns = parseInt(sessionStorage.getItem(TURNS_KEY) || "4", 10);
-  if (![4, 6, 8].includes(meetingTurns)) meetingTurns = 4;
+  if (![4, 8, 16].includes(meetingTurns)) meetingTurns = 4;
 
   // DOM Elements
   const loginScreen = document.getElementById("login-screen");
